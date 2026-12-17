@@ -1,0 +1,25 @@
+
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the preferred article below."
+title: "Clustering via Jenks Natural Breaks (JNB)"
+type: software
+authors:
+  - family-names: Saleh
+    given-names: Mahdi
+    orcid: "https://orcid.org/0000-0002-6690-5510"
+repository-code: "https://github.com/MSH19/Clustering-via-Jenks-Natural-Breaks"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Saleh
+      given-names: Mahdi
+  title: "Evaluation of Jenks Natural Breaks Clustering Algorithm for Changepoint Identification in Streaming Sensor Data"
+  journal: "IEEE Sensors Letters"
+  year: 2024
+  month: 10
+  volume: 8
+  issue: 10
+  start: 1
+  end: 4
+  doi: "10.1109/LSENS.2024.3456292"
